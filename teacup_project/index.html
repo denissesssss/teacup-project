@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tea Cup Project</title>
+</head>
+
+<body style="background-color: #1e1e2f; text-align: center; font-family: Arial; color: white; margin: 0;">
+
+  <h1 style="padding-top: 30px;">☕ My 3D Tea Cup Project</h1>
+
+  <h2>Animation</h2>
+  <div style="margin: 20px;">
+    <video controls width="450" style="border-radius: 15px;">
+      <source src="teacup.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <h2>Rendered Images</h2>
+  <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 20px;">
+    <img src="render1.png" width="280" style="border-radius: 15px;">
+    <img src="render2.png" width="280" style="border-radius: 15px;">
+    <img src="render3.png" width="280" style="border-radius: 15px;">
+  </div>
+
+  <h2>3D Models</h2>
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 30px;">
+    <model-viewer src="model1.glb"
+      auto-rotate
+      camera-controls
+      exposure="1.5"
+      style="width:300px; height:300px; background-color:#2a2a40; border-radius:15px;">
+    </model-viewer>
+
+    <model-viewer src="model2.glb"
+      auto-rotate
+      camera-controls
+      exposure="1.5"
+      style="width:300px; height:300px; background-color:#2a2a40; border-radius:15px;">
+    </model-viewer>
+
+    <model-viewer src="model3.glb"
+      auto-rotate
+      camera-controls
+      exposure="1.5"
+      style="width:300px; height:300px; background-color:#2a2a40; border-radius:15px;">
+    </model-viewer>
+  </div>
+
+</body>
+</html>
